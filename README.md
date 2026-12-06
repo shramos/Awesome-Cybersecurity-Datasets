@@ -43,6 +43,7 @@ Happy learning!
 
 ### Software
 * [Javascript Vulnerability dataset](http://www.inf.u-szeged.hu/~ferenc/papers/JSVulnerabilityDataSet/)  - Dataset constructed from the vulnerability information in public databases of the Node Security Project and the Snyk platform, and code fixing patches from GitHub.
+* [CIRCL CVE Vulnerability Intel MCP](https://github.com/theluckystrike/circl-cve-vulnerability-intel-mcp) - Open-source Model Context Protocol interface to the public CIRCL CVE vulnerability dataset for querying CVE records, vendor products, and recent advisories with zero API keys.
 
 ### WebApps
 * [West Point NSA Data Sets](https://www.westpoint.edu/crc/SitePages/DataSets.aspx) - Snort Intrusion Detection Log. Domain Name Service Logs. Web Server Logs. Log Server Aggregate Log.
