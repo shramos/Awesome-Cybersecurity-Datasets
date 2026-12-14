@@ -79,6 +79,7 @@ Happy learning!
 ### Email
 * [2007 TREC Public Spam Corpus](https://plg.uwaterloo.ca/~gvcormac/treccorpus07/about.html) - The corpus trec07p contains 75,419 messages: 25220 ham and 50199 spam.
 * [SPAM list](https://techhelplist.com/spam-list) - List of SPAM messages.
+* [UK Bank and Building Society Email Readiness Index](https://github.com/muhalaa/uk-bank-email-readiness-index) - MX, SPF and DMARC records (with DKIM, BIMI, MTA-STS and TLS-RPT reported) of every bank and building society on the UK Prudential Regulation Authority's lists as at 1 December 2026 (319 firms, 317 graded), read from public DNS on 9 December 2026 and graded A to F. One row per firm plus totals by firm type. CSV, CC BY 4.0, published by ROI Maximizer.
 
 ### Fraud
 * [Credit Card Fraud](https://www.kaggle.com/samkirkiles/credit-card-fraud/data) - The datasets contains transactions made by credit cards in September 2013 by european cardholders. This dataset presents transactions that occurred in two days, where we have 492 frauds out of 284,807 transactions. The dataset is highly unbalanced, the positive class (frauds) account for 0.172% of all transactions.
